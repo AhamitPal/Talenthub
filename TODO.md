@@ -1,0 +1,5 @@
+- [ ] Initialize Git repository in the current directory
+- [ ] Add all project files to Git staging area
+- [ ] Commit the changes with an initial message
+- [ ] Create a new public GitHub repository named 'Talenthub' using GitHub CLI
+- [ ] Push the committed code to the GitHub repository
